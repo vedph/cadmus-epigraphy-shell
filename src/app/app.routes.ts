@@ -22,7 +22,6 @@ export const routes: Routes = [
   {
     path: 'reset-password',
     component: ResetPasswordComponent,
-    canActivate: [jwtGuard],
   },
   {
     path: 'register-user',
@@ -44,7 +43,7 @@ export const routes: Routes = [
     path: 'items/:id',
     loadComponent: () =>
       import('@myrmidon/cadmus-item-editor').then(
-        (module) => module.ItemEditorComponent
+        (module) => module.ItemEditorComponent,
       ),
     canActivate: [jwtGuard],
     canDeactivate: [pendingChangesGuard],
@@ -53,7 +52,7 @@ export const routes: Routes = [
     path: 'items',
     loadComponent: () =>
       import('@myrmidon/cadmus-item-list').then(
-        (module) => module.ItemListComponent
+        (module) => module.ItemListComponent,
       ),
     canActivate: [jwtGuard],
   },
@@ -61,7 +60,7 @@ export const routes: Routes = [
     path: 'search',
     loadComponent: () =>
       import('@myrmidon/cadmus-item-search').then(
-        (module) => module.ItemSearchComponent
+        (module) => module.ItemSearchComponent,
       ),
     canActivate: [jwtGuard],
   },
@@ -70,7 +69,7 @@ export const routes: Routes = [
     path: 'thesauri/:id',
     loadComponent: () =>
       import('@myrmidon/cadmus-thesaurus-editor').then(
-        (module) => module.ThesaurusEditorFeatureComponent
+        (module) => module.ThesaurusEditorFeatureComponent,
       ),
     canActivate: [editorGuard],
   },
@@ -78,7 +77,7 @@ export const routes: Routes = [
     path: 'thesauri',
     loadComponent: () =>
       import('@myrmidon/cadmus-thesaurus-list').then(
-        (module) => module.ThesaurusListComponent
+        (module) => module.ThesaurusListComponent,
       ),
     canActivate: [editorGuard],
   },
@@ -87,7 +86,7 @@ export const routes: Routes = [
     path: 'items/:iid/general',
     loadChildren: () =>
       import('@myrmidon/cadmus-part-general-pg').then(
-        (module) => module.CADMUS_PART_GENERAL_PG_ROUTES
+        (module) => module.CADMUS_PART_GENERAL_PG_ROUTES,
       ),
     canActivate: [jwtGuard],
   },
@@ -95,7 +94,7 @@ export const routes: Routes = [
     path: 'items/:iid/philology',
     loadChildren: () =>
       import('@myrmidon/cadmus-part-philology-pg').then(
-        (module) => module.CADMUS_PART_PHILOLOGY_PG_ROUTES
+        (module) => module.CADMUS_PART_PHILOLOGY_PG_ROUTES,
       ),
     canActivate: [jwtGuard],
   },
@@ -104,7 +103,7 @@ export const routes: Routes = [
     path: 'items/:iid/geography',
     loadChildren: () =>
       import('@myrmidon/cadmus-part-geo-pg').then(
-        (module) => module.CADMUS_PART_GEO_PG_ROUTES
+        (module) => module.CADMUS_PART_GEO_PG_ROUTES,
       ),
     canActivate: [jwtGuard],
   },
@@ -113,7 +112,7 @@ export const routes: Routes = [
     path: 'items/:iid/epigraphy',
     loadChildren: () =>
       import('@myrmidon/cadmus-part-epigraphy-pg').then(
-        (module) => module.CADMUS_PART_EPIGRAPHY_PG_ROUTES
+        (module) => module.CADMUS_PART_EPIGRAPHY_PG_ROUTES,
       ),
     canActivate: [jwtGuard],
   },
@@ -122,7 +121,7 @@ export const routes: Routes = [
     path: 'graph',
     loadComponent: () =>
       import('@myrmidon/cadmus-graph-pg-ex').then(
-        (module) => module.GraphEditorExFeatureComponent
+        (module) => module.GraphEditorExFeatureComponent,
       ),
     canActivate: [jwtGuard],
   },
@@ -131,7 +130,7 @@ export const routes: Routes = [
     path: 'preview',
     loadChildren: () =>
       import('@myrmidon/cadmus-preview-pg').then(
-        (module) => module.CADMUS_PART_PREVIEW_PG_ROUTES
+        (module) => module.CADMUS_PART_PREVIEW_PG_ROUTES,
       ),
     canActivate: [jwtGuard],
   },
@@ -140,7 +139,7 @@ export const routes: Routes = [
     path: 'flags',
     loadComponent: () =>
       import('@myrmidon/cadmus-flags-pg').then(
-        (module) => module.FlagsEditorFeatureComponent
+        (module) => module.FlagsEditorFeatureComponent,
       ),
     canActivate: [jwtGuard],
   },

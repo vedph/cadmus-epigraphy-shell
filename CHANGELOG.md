@@ -1,5 +1,7 @@
 # History
 
+- 2026-10-24: reset password page fix.
+
 ## 16.0.0
 
 - 2026-10-03: ⚠️ migrated to signal forms bumping major versions to 16.
