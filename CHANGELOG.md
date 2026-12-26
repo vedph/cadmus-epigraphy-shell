@@ -79,13 +79,13 @@
 ## 12.0.0
 
 - 2025-05-05:
-  - ⚠️ [refactored model](https://github.com/vedph/cadmus-epigraphy/blob/master/docs/epi-support.md) of `EpiSupportPart` by removing housing structure functions and types.
+  - ⚠️ [refactored model](https://github.com/vedph/cadmus-epigraphy/blob/master/docs/epi-support-part.md) of `EpiSupportPart` by removing housing structure functions and types.
   - fixes to epigraphic support thesauri names.
 
 ## 11.0.0
 
 - 2025-04-01:
-  - ⚠️ [refactored model](https://github.com/vedph/cadmus-epigraphy/blob/master/docs/epi-scripts.md) of renamed `EpiScriptsPart` (formerly `EpiWritingPart`): `@myrmidon/cadmus-part-epigraphy-scripts`.
+  - ⚠️ [refactored model](https://github.com/vedph/cadmus-epigraphy/blob/master/docs/epi-scripts-part.md) of renamed `EpiScriptsPart` (formerly `EpiWritingPart`): `@myrmidon/cadmus-part-epigraphy-scripts`.
   - updated peer dependencies in `@myrmidon/cadmus-part-epigraphy-pg`
 
 ## 10.0.0
@@ -94,7 +94,7 @@
   - updated Angular and packages.
   - changed part editor titles to take advantage of `modelName`.
   - added `grooveType` to `EpiTechniquePart`.
-  - ⚠️ [refactored model](https://github.com/vedph/cadmus-epigraphy/blob/master/docs/epi-support.md) of `EpiSupportPart`.
+  - ⚠️ [refactored model](https://github.com/vedph/cadmus-epigraphy/blob/master/docs/epi-support-part.md) of `EpiSupportPart`.
 
 ## 9.0.0
 
